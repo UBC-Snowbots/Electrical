@@ -5009,6 +5009,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 111.76) (xy 124.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f5142e-13de-4f59-8b30-0d4397a9f7e1")
+	)
+	(wire
+		(pts
 			(xy 68.58 140.97) (xy 55.88 140.97)
 		)
 		(stroke
@@ -11504,6 +11514,83 @@
 			(project "STM32G431-Breakout"
 				(path "/e071837a-fa79-4fd9-b218-95b9d42cc3bb"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 124.46 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c29dfddd-5a68-42f0-a4a1-e71943a44612")
+		(property "Reference" "#PWR050"
+			(at 120.65 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 117.86 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1da1a28c-c52c-48a5-a626-0a1923b9e230")
+		)
+		(instances
+			(project "STM32G431-Breakout"
+				(path "/e071837a-fa79-4fd9-b218-95b9d42cc3bb"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
